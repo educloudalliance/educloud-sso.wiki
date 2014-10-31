@@ -15,9 +15,19 @@ https://idp.example.com/jwtauth?return_to=https%3A%2F%2Fsp.example.com%2Fsso%2Fj
 
 4. IDP collects the data to be send to SP from its local user database and encodes it to JWT signed with secret key.
 
+Example data:
+
+{
+  "sub": 1234567890,
+  "name": "John Doe",
+  "admin": true
+}
+
 5. IDP redirects the user to the SP return_to address with JWT added as extra parameter.
 
 Example:
 https://sp.example.com/sso/jwt?data1=foo&data2=bar&jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEyMzQ1Njc4OTAsIm5hbWUiOiJKb2huIERvZSIsImFkbWluIjp0cnVlfQ.eoaDVGTClRdfxUZXiPs3f8FmJDkDE_VCQFXqKxpLsts
 
 6. SP checks the query and decodes the JWT from the parameter.
+
+7. SP uses the data get from the JWT to do its magic.
