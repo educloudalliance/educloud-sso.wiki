@@ -1,3 +1,0 @@
-Work in progress...
-
-This page describes a simple JWT based workflow for providing IDP functionality from LMS or other system with local user database. 
