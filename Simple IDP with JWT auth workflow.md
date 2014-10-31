@@ -1,5 +1,3 @@
-Work in progress...
-
 This page describes a simple JWT based workflow for providing IDP functionality from LMS or other system with local user database to other systems (SP) wanting to authenticate users.
 
 IDP and SP share a common secret key to be used to sign and validate JWT. IDP should also check return_to -addresses and only allow redirects to preconfigured domains. Since JWT is not encrypted, all communication should use https.
@@ -30,4 +28,13 @@ https://sp.example.com/sso/jwt?data1=foo&data2=bar&jwt=eyJhbGciOiJIUzI1NiIsInR5c
 
 6. SP checks the query and decodes the JWT from the parameter.
 
-7. SP uses the data get from the JWT to do its magic.
+7. SP uses the data it gets from the JWT to do its magic.
+
+To do:
+- How to handle and communicate errors in and between IDP and SP?
+
+Links and tools on the subject:
+http://jwt.io/
+https://api.opinsys.fi/v3/sso/developers
+https://github.com/firebase/php-jwt
+
