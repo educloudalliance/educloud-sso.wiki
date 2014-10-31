@@ -31,10 +31,12 @@ https://sp.example.com/sso/jwt?data1=foo&data2=bar&jwt=eyJhbGciOiJIUzI1NiIsInR5c
 7. SP uses the data it gets from the JWT to do its magic.
 
 To do:
-- How to handle and communicate errors in and between IDP and SP?
+
+* How to handle and communicate errors in and between IDP and SP?
 
 Links and tools on the subject:
-http://jwt.io/
-https://api.opinsys.fi/v3/sso/developers
-https://github.com/firebase/php-jwt
+
+* http://jwt.io/
+* https://api.opinsys.fi/v3/sso/developers
+* https://github.com/firebase/php-jwt
 
