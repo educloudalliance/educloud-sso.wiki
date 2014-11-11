@@ -1,4 +1,4 @@
-# Status 3-November-2014
+# Status 11-November-2014
 
 ![EduCloud Pilot Authentication](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-development/master/images/educloud_pilot_auth_status.png "EduCloud Pilot authentication")
 
@@ -17,17 +17,17 @@ LMS saml2 SP. Dream School and peda.net are done.
 
 Role database is working, and in production.
 
+LMD IDP: Peda.net authenticate user by using JWT. Dream school is working as SAML2 idp.
+
+
+Overall status: peda.net and Dream School are already for piloting.
+
 ##Under a work
 
-MePIN SAML2 IDP. Under a testing.
-
-LMS login. Dream school is working with IDP. Peda.net is working with OAuth.
-
-Plenty of school informations still missing from role database.
+Three LMS still missing: Fronter, Mediamaisteri and It'sLearning.
 
 ### simpleSAMLphp - integrating via JWT, OpenID, OAuth, etc.
 There are several open discussions requesting specific details about how to integrate simpleSAMLphp with authentication standards, protocols, etc:
 * [JWT](https://groups.google.com/forum/#!topic/simplesamlphp/N5hLo_Rwb0A)
 * [OpenID](https://groups.google.com/forum/#!topic/simplesamlphp/j28MndGmlls)
 * [OAuth](https://groups.google.com/forum/#!topic/simplesamlphp/6Yo7fkEoHGA)
-
