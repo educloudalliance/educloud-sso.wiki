@@ -1,4 +1,4 @@
-# Status 11-November-2014
+# Status 17-November-2014
 
 ![EduCloud Pilot Authentication](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-development/master/images/educloud_pilot_auth_status.png "EduCloud Pilot authentication")
 
@@ -24,7 +24,11 @@ Overall status: peda.net and Dream School are already for piloting.
 
 ##Under a work
 
-Three LMS still missing: Fronter, Mediamaisteri and It'sLearning.
+It'sLearning under a work at the moment.
+
+Mediamaisteri Moodle won't join the pilot.
+
+Fronter possibly also in pilot.
 
 ### simpleSAMLphp - integrating via JWT, OpenID, OAuth, etc.
 There are several open discussions requesting specific details about how to integrate simpleSAMLphp with authentication standards, protocols, etc:
