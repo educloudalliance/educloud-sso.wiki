@@ -2,7 +2,7 @@
 
 (Under construction)
 
-EduCloud Auth has identified a component called _Authn Selector Service_ that is used for adding authentication methods for users holding oppija ID (OID) in Opintopolku. When user's oppija ID is known, the user (later Invitee) can be invited (by Invitator) to choose one or many authentication methods from the set of supported methods.
+EduCloud Auth has identified a component called _Authn Selector Service_ that is used for adding authentication methods for users holding student ID ("oppija ID" in Finnish, OID for short) in Opintopolku. When user's oppija ID is known, the user (later Invitee) can be invited (by Invitator) to choose one or many authentication methods from the set of supported methods.
 
 ## Architecture
 
