@@ -9,7 +9,7 @@ EduCloud Auth has identified a component called _Authn Selector Service_ that is
 The following components have been identified:
 
 - Selector Service: The Authn Selector Service described in this page
-- Proxy IdP: SAML Identity Provider connected to supported authentication methods (see EduCloud SSO)
+- [Proxy IdP](https://github.com/educloudalliance/educloud-sso/wiki/Proxy-IdP): SAML Identity Provider connected to supported authentication methods
 - RoleDB: Cache and API-proxy in between Selector Service and Opintopolku
 - Opintopolku: The system containing user data (including oppija IDs)
 
