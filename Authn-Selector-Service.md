@@ -13,7 +13,7 @@ The following components have been identified:
 - RoleDB: Cache and API-proxy in between Selector Service and Opintopolku
 - Opintopolku: The system containing user data (including oppija IDs)
 
-Selector Service is used by Invitator for asking Invitees to add a link between authentication methods and their oppija IDs.
+Selector Service is used by Invitator for asking Invitees to add a link between authentication methods and their oppija IDs. Initially the links are stored in RoleDB.
 
 ## Sequence diagram
 
